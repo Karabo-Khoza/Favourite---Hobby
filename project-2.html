@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Fave Hobby&#x270F;</title>
+    <style>
+      body {
+        background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+        color: #685454;
+      }
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+      }
+      img {
+        max-width: 100%;
+      }
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid #bb5a5a;
+        color: #bb5a5a;
+        background: white;
+        font-size: 20px;
+        border-radius: 6px;
+        padding: 10px 15px;
+        transition: all 200ms ease-in-out;
+      }
+      button:hover {
+        background: #bb5a5a;
+        color: white;
+        border: 1px solid white;
+        cursor: pointer;
+      }
+      footer {
+        text-align: center;
+        margin: 10px 0;
+        font-size: 18px;
+      }
+      p {
+        text-align: center;
+        line-height: 1.5;
+        font-size: 18px;
+      }
+      a {
+        color: #685454;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .container {
+        max-width: 600px;
+        margin: 20px auto;
+        background: #ebd5d5;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      .theme-button {
+        font-size: 10px;
+        background: white;
+        color: #bb5a5a;
+        padding: 5px 8px;
+      }
+      .theme-button:hover {
+        background: #bb5a5a;
+        color: white;
+      }
+      .drawing-intro-pic {
+        border-radius: 10px;
+        transition: all 200ms ease-in-out;
+      }
+      .drawing-intro-pic:hover {
+        transform: scale(1.1);
+        filter: contrast(80%);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 7px;
+      }
+      .grid img {
+        width: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      .dark {
+        background: #3a9188;
+        color: #283739;
+      }
+      .dark .container {
+        background: #347474;
+      }
+      .dark a {
+        color: #062925;
+      }
+      .dark button {
+        background: #347474;
+        color: #062925;
+        border: 1px solid #062925;
+        transition: all 200ms ease-in-out;
+      }
+      .dark button:hover {
+        background: #062925;
+        color: #347474;
+        border: 1px solid #347474;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change Theme</button>
+    <div class="container">
+      <h1>Drawing</h1>
+      <h2><em>Drawing</em> is my sanctuary</h2>
+      <a href="https://en.wikipedia.org/wiki/Drawing" target="_blank">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/166/497/original/abuzar-xheikh-SNVC90WvQLk-unsplash.jpg?1748018404"
+          alt="Someone Drawing"
+          class="drawing-intro-pic"
+      /></a>
+      <div class="grid">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/166/467/original/dan-kb-_9gmu8HqnIY-unsplash.jpg?1748001910"
+          alt="Someone Drawing"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/166/489/original/andy-calhoun-EjFlHhjrO9I-unsplash.jpg?1748017696"
+          alt="Someone Drawing"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/166/495/original/thiago-barletta-sHzFtN-b1Yw-unsplash.jpg?1748018131"
+          alt="Someone Drawing"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/166/496/original/kolkatar-chobiwala-_0PnEuvkv8M-unsplash.jpg?1748018149"
+          alt="Someone Drawing"
+        />
+      </div>
+      <p>
+        Drawing is one of the oldest forms of human expression within the visual
+        arts. It is generally concerned with the marking of lines and areas of
+        tone onto paper/other material, where the accurate representation of the
+        visual world is expressed upon a plane surface.
+        <br /><br />
+        📖<a
+          href="https://www.eden-gallery.com/news/what-is-drawing"
+          target="_blank"
+          ><strong>Read more about it</strong></a
+        >
+      </p>
+      <button>Learn how to Draw</button>
+    </div>
+    <footer>Coded with ❤️ by Karabo Khoza</footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+
+        if (body.classList.contains("dark")) {
+          body.classList.remove("dark");
+        } else {
+          body.classList.add("dark");
+        }
+      }
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
